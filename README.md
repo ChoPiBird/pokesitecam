@@ -5,4 +5,4 @@ These pages moved to the ChoPiBird website:
 - Support: https://chopibird.com/site-cam/support
 - Privacy Policy: https://chopibird.com/site-cam/privacy
 
-The old URLs here redirect automatically (the `?lang=` parameter is kept).
+The old URLs here redirect automatically: the intro page goes to https://chopibird.com/site-cam, and the language (`?lang=` first, then the browser language) picks the Japanese (`/ja/`), Traditional Chinese (default) or English (`/en/`) page.

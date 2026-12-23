@@ -3,15 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>POKE SiteCam Support — moved</title>
+<title>介紹頁｜POKE SiteCam（已搬家）</title>
 <meta name="robots" content="noindex">
-<link rel="canonical" href="https://chopibird.com/site-cam/support">
-<meta http-equiv="refresh" content="0; url=https://chopibird.com/site-cam/support">
-<script>location.replace("https://chopibird.com/site-cam/support" + location.search);</script>
-<style>body{font:16px/1.7 system-ui,sans-serif;max-width:560px;margin:15vh auto;padding:0 16px;color:#3A2413;background:#FDF5E4}a{color:#3A2413;font-weight:700}</style>
+<link rel="canonical" href="https://chopibird.com/site-cam">
+<script>
+// 舊網址（GitHub Pages）轉到官網 chopibird.com 對應頁面。
+// 語言：?lang=xx 優先，其次瀏覽器語言；官網只有繁中（預設）、/en/、/ja/。
+(function () {
+  var q = new URLSearchParams(location.search).get("lang");
+  var l = (q || (navigator.languages && navigator.languages[0]) || navigator.language || "zh").toLowerCase();
+  var prefix = l.indexOf("ja") === 0 ? "/ja" : (l.indexOf("zh") === 0 ? "" : "/en");
+  location.replace("https://chopibird.com" + prefix + "/site-cam");
+})();
+</script>
+<meta http-equiv="refresh" content="1; url=https://chopibird.com/site-cam">
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; font: 16px/1.6 -apple-system, "PingFang TC", "Noto Sans TC", sans-serif; background: #fff; color: #222; padding: 0 16px; }
+  @media (prefers-color-scheme: dark) { body { background: #111; color: #eee; } a { color: #7fb4ff; } }
+  main { max-width: 32em; text-align: center; }
+</style>
 </head>
 <body>
-<p>這一頁已經搬到 ChoPiBird 官網：<a href="https://chopibird.com/site-cam/support">chopibird.com/site-cam/support</a>（支援與常見問題）</p>
-<p>This page has moved to <a href="https://chopibird.com/site-cam/support">chopibird.com/site-cam/support</a> (Support).</p>
+<main>
+  <p>POKE SiteCam 的介紹頁已搬到官網。<br>This page has moved to the official site.</p>
+  <p><a href="https://chopibird.com/site-cam">https://chopibird.com/site-cam</a></p>
+</main>
 </body>
 </html>
