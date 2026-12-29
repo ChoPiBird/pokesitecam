@@ -1,5 +1,8 @@
 # POKE SiteCam support & privacy (moved)
 
+- App Store：https://apps.apple.com/app/id6846690758
+- 官網：https://chopibird.com/site-cam
+
 These pages moved to the ChoPiBird website:
 
 - Support: https://chopibird.com/site-cam/support
